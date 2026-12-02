@@ -1,7 +1,7 @@
 # GroveGames.Steering
 
 [![Build Status](https://github.com/grovegs/Steering/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Steering/actions/workflows/release.yml)
-[![Tests](https://github.com/grovegs/Steering/actions/workflows/tests.yml/badge.svg)](https://github.com/grovegs/Steering/actions/workflows/tests.yml)
+[![Checks](https://github.com/grovegs/Steering/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Steering/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.Steering)](https://www.nuget.org/packages/GroveGames.Steering)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Steering)](https://github.com/grovegs/Steering/releases/latest)
 
