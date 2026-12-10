@@ -3,7 +3,7 @@
   "version": "0.2.2",
   "displayName": "GroveGames.Steering",
   "description": "Context steering that picks a movement direction from interest and danger maps, for .NET and Unity",
-  "unity": "6000.3",
+  "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Steering",
   "changelogUrl": "https://github.com/grovegs/Steering/releases",
   "licensesUrl": "https://github.com/grovegs/Steering/blob/main/LICENSE",
