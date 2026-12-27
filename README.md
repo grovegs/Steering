@@ -1,11 +1,11 @@
 # GroveGames.Steering
 
+Context steering for game AI in C#, for Unity and .NET: agents choose a direction from what attracts them and what they avoid.
+
 [![Build Status](https://github.com/grovegs/Steering/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Steering/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Steering/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Steering/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.Steering)](https://www.nuget.org/packages/GroveGames.Steering)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Steering)](https://github.com/grovegs/Steering/releases/latest)
-
-Context steering that picks a movement direction from interest and danger maps, for .NET and Unity
 
 ## Features
 
@@ -58,20 +58,20 @@ agent.CompleteFrame(deltaTime);
 ### Installation
 
 1. Install the core package via [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity):
-   - Open Window > NuGet > Manage NuGet Packages
-   - Search for `GroveGames.Steering` and install
+    - Open Window > NuGet > Manage NuGet Packages
+    - Search for `GroveGames.Steering` and install
 
 2. Add the Unity package via Git URL:
-   - Open Package Manager (Window > Package Manager)
-   - Click "+" > "Add package from git URL"
-   - Enter: `https://github.com/grovegs/Steering.git?path=src/GroveGames.Steering.Unity/Packages/com.grovegames.steering`
+    - Open Package Manager (Window > Package Manager)
+    - Click "+" > "Add package from git URL"
+    - Enter: `https://github.com/grovegs/Steering.git?path=src/GroveGames.Steering.Unity/Packages/com.grovegames.steering`
 
 3. Create a `csc.rsp` file in your `Assets/` directory with the following content to enable C# 10 features:
 
-   ```text
-   -langversion:10
-   -nullable:enable
-   ```
+    ```text
+    -langversion:10
+    -nullable:enable
+    ```
 
 ### Usage
 

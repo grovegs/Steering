@@ -26,8 +26,8 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>Context steering that picks a movement direction from interest and danger maps, for .NET and Unity</Description>
-    <PackageTags>steering;context-steering;ai;movement;unity</PackageTags>
+    <Description>Context steering for game AI in C#, for Unity and .NET: agents choose a direction from what attracts them and what they avoid.</Description>
+    <PackageTags>steering-behaviors;context-steering;game-ai;unity;gamedev</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
