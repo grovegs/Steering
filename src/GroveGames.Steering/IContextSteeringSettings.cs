@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Steering;
+namespace GroveGames.Steering;
 
 public interface IContextSteeringSettings
 {
