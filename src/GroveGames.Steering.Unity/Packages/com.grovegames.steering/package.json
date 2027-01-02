@@ -2,7 +2,7 @@
   "name": "com.grovegames.steering",
   "version": "0.3.0",
   "displayName": "GroveGames.Steering",
-  "description": "Context steering that picks a movement direction from interest and danger maps, for .NET and Unity",
+  "description": "Context steering for game AI in C#, for Unity and .NET: agents choose a direction from what attracts them and what they avoid.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Steering",
   "changelogUrl": "https://github.com/grovegs/Steering/releases",
