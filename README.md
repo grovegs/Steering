@@ -1,6 +1,6 @@
 # GroveGames.Steering
 
-Context steering for game AI in C#, for Unity and .NET: agents choose a direction from what attracts them and what they avoid.
+Movement for game AI that heads for its goals, steers around danger and does not flicker. C# for Unity and .NET.
 
 [![Build Status](https://github.com/grovegs/Steering/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Steering/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Steering/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Steering/actions/workflows/checks.yml)
